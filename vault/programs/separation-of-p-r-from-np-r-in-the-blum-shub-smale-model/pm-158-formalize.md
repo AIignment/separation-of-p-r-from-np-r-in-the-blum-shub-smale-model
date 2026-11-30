@@ -6,7 +6,7 @@ title: "Formalize Separation of P_R from NP_R in the Blum–Shub–Smale Model i
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/#step-pm-158-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Separat
 ### Unlocks
 
 - [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/pm-158-frontier|Map barriers, subcases & attack frontier for Separation of P_R from NP_R in the Blum–Shub–Smale Model]]
+- [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/frt_6b85c245e705|Push the frontier: Separation of P_R from NP_R in the Blum–Shub–Smale Model]]
 
 <!-- agihome:end -->
 

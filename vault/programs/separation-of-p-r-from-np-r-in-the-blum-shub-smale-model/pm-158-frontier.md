@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Separation of P_R from NP_R
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/#step-pm-158-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/pm-158-formalize|Formalize Separation of P_R from NP_R in the Blum–Shub–Smale Model in Lean 4]]
+
+### Unlocks
+
+- [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/frt_6b85c245e705|Push the frontier: Separation of P_R from NP_R in the Blum–Shub–Smale Model]]
 
 <!-- agihome:end -->
 

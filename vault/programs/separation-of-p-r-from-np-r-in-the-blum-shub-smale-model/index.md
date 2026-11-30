@@ -27,6 +27,8 @@ In the standard ordered-real Blum–Shub–Smale model, machines use finitely ma
 
 - [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/pm-158-formalize|Formalize Separation of P_R from NP_R in the Blum–Shub–Smale Model in Lean 4]] `verified` · w20
 - [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/pm-158-frontier|Map barriers, subcases & attack frontier for Separation of P_R from NP_R in the Blum–Shub–Smale Model]] `verified` · w30
+- [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/frt_6b85c245e705|Push the frontier: Separation of P_R from NP_R in the Blum–Shub–Smale Model]] `verified` · w60
+- [[programs/separation-of-p-r-from-np-r-in-the-blum-shub-smale-model/task_f6584634254cfc33|Check guarded arithmetic examples against constant-free and arbitrary-constant BSS definitions]] `verified` · w10
 
 <!-- agihome:end -->
 
